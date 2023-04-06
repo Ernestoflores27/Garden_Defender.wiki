@@ -249,12 +249,26 @@ Drivers setup
     echo 'export LD_LIBRARY_PATH=/opt/opencv-4.1.0/lib:$LD_LIBRARY_PATH' >> .bashrc. .bashrc
 
 8.-Clone config file:
+```bash
+cd ~
+echo 'export LD_LIBRARY_PATH=/opt/opencv-4.1.0/lib:$LD_LIBRARY_PATH' >> .bashrc. .bashrc
+```
 
-    git clone https://gist.github.com/sol-prog/ed383474872958081985de733eaf352d opencv_cpp_compile_settings
-    cd opencv_cpp_compile_settings/
-    sudo cp opencv.pc /usr/lib/arm-linux-gnueabihf/pkgconfig
-    cd ~
-    rm -rf opencv_cpp_compile_settings/
+Clone this repo using 
+```bash
+git clone https://github.com/Ernestoflores27/Garden_Defender.git
+```
+Build using cmake
+```bash
+cd Garden_Defender
+make
+```
+
+# Run
+```bash
+sudo Garden_Defender/build/garden_defender
+```
+
 
 Code
 ====
