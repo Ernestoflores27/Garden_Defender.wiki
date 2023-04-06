@@ -275,7 +275,7 @@ Code
 
 Go to the GitHub:
 
-https://github.com/Ernestoflores27/Garden\_Defender
+https://github.com/Ernestoflores27/Garden_Defender
 
 Also, you can see the documentation in the following link: [https://ernestoflores27.github.io/Garden\_Defender/html/index.html](https://ernestoflores27.github.io/Garden_Defender/html/index.html)
 
