@@ -17,20 +17,42 @@ Testing framework: Google Test
 ## Test method:
 ### TestMain.cpp
 * VideoCaptureTest
+
+Test Step:
+
 Create a Camera object and set the resolution to 640x480.
+
 Call the getVideoCapture method of the Camera object to obtain the VideoCapture object.
+
 Check whether the returned VideoCapture object has been opened.
+
 Release the VideoCapture object.
-·Expected results: The expected result is that the returned VideoCapture object has been opened.
+
+Expected results: 
+
+The expected result is that the returned VideoCapture object has been opened.
+
 * DetectionTest
+
+Test Step:
+
 Create a Camera object and set the resolution to 640x480.
+
 Call the getVideoCapture method of the Camera object to obtain the VideoCapture object.
+
 Create a Turret object and set the servo pins to 23, 24, 25, change the position to (0,0), and move the servo.
+
 Create a Detector object and set the model file path, confidence, non-maximum suppression threshold, VideoCapture object, and Turret object.
+
 Call the detect method of the Detector object to check whether there are any objects present.
+
 Check whether the number of detected objects is greater than 0.
+
 Release the VideoCapture and Turret objects.
-* Expected results: The expected result is that the number of detected objects is greater than 0.
+
+Expected results: 
+
+The expected result is that the number of detected objects is greater than 0.
 
 2. TestTurret.cpp
 (1) testChangePosition
