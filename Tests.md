@@ -15,15 +15,14 @@ Programming language: C++
 Build tool: CMAKE
 Testing framework: Google Test
 ## Test method:
-* TestMain.cpp
-***
-VideoCaptureTest
-> Create a Camera object and set the resolution to 640x480.
-> Call the getVideoCapture method of the Camera object to obtain the VideoCapture object.
-> Check whether the returned VideoCapture object has been opened.
-> Release the VideoCapture object.
-Expected results: The expected result is that the returned VideoCapture object has been opened.
-2.DetectionTest
+### TestMain.cpp
+* VideoCaptureTest
+Create a Camera object and set the resolution to 640x480.
+Call the getVideoCapture method of the Camera object to obtain the VideoCapture object.
+Check whether the returned VideoCapture object has been opened.
+Release the VideoCapture object.
+·Expected results: The expected result is that the returned VideoCapture object has been opened.
+* DetectionTest
 Create a Camera object and set the resolution to 640x480.
 Call the getVideoCapture method of the Camera object to obtain the VideoCapture object.
 Create a Turret object and set the servo pins to 23, 24, 25, change the position to (0,0), and move the servo.
