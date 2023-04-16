@@ -1,9 +1,9 @@
 # Introduction
-This page will mainly be used to describe unit tests for software development. Field tests for testing products outdoors have already been described in detail on other homepages.Unit test can mprove the quality and stability of code by ensuring that every unit in the software works as expected.
+This page will mainly be used to describe unit tests for software development. Unit test can improve the quality and stability of code by ensuring that every unit in the software works as expected.
 The following files were written to perform these tests on individual modules of the code:
-TestMain.cpp
-TestTurret.cpp
-TestServos.cpp
+* TestMain.cpp
+* TestTurret.cpp
+* TestServos.cpp
 
 # Test Plan
 This project calls on the monitoring function of the camera and the rotation function of servos. Therefore, we have to test against the detection function of the camera and the rotation function of servos.
@@ -184,6 +184,11 @@ Passed with a 100% success rate.
 ![](https://github.com/Ernestoflores27/Garden_Defender/blob/main/assets/TestServos.png)
 
 Passed with a 100% success rate.
+# Field tests 
+The field tests in the outdoor test have been described in detail in other sections, inside the video on the homepage. Two images are posted below from testing automatic and manual mode monitoring indoors：
+
+![](https://github.com/Ernestoflores27/Garden_Defender/blob/main/assets/ManualMode.jpg)
+![](https://github.com/Ernestoflores27/Garden_Defender/blob/main/assets/AutoMode.jpg)
 
 
 
