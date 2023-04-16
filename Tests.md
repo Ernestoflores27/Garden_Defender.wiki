@@ -19,7 +19,6 @@ Testing framework: Google Test
 * VideoCaptureTest
 
 Test Step:
-
 Create a Camera object and set the resolution to 640x480.
 
 Call the getVideoCapture method of the Camera object to obtain the VideoCapture object.
