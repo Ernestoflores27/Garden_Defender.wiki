@@ -316,7 +316,7 @@ Our team
 ============
 Maël Dorne 2806329D
 Ernesto Flores 2659823F
-Ming Jiao Wang 2834505W
+Mingjiao Wang 2834505W
 
 Social media
 ============
