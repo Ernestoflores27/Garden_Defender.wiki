@@ -312,6 +312,12 @@ Our project has presence in social media and many people has shown interest in a
 
 Our strategy was to use TikTok as our main social media an direct the audience to our different channels. We continuously uploaded content about the project development and we used Facebook and Instagram stories to show our progress.
 
+Our team
+============
+Maël Dorne 2806329D
+Ernesto Flores 2659823F
+Ming Jiao Wang 2834505W
+
 Social media
 ============
 
